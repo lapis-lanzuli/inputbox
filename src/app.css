@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url('/fonts/Nunito-Regular.ttf') format('truetype');
+
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 30px;
+}
+
+body {
+    font-family: 'Nunito';
+    background: rgb(13, 0, 31);
+    min-height: 100vh;
+    font-size: 1rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 1rem;
+}
+
+textarea {
+    font-family: 'Nunito';
+    background: transparent;
+    outline: none;
+    border: none;
+    resize: none;
+
+    color: rgb(210, 172, 240);
+    /* text-shadow: 0 0 1rem oklch(from currentColor calc(l * 0.7) calc(c * 2) calc(h + 10)); */
+
+    width: 100%;
+    height: 100vh;
+
+    text-align: left;
+
+    display: flex;
+    align-items: center;
+}
+
+::selection {
+    background: rgba(255, 255, 255, 0.2);
+}
