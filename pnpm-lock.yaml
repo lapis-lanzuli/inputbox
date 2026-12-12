@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@sveltejs/adapter-static':
+        specifier: ^4.0.1
+        version: 4.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2))(svelte@5.60.2)(typescript@6.0.3)(vite@8.4.2))
     devDependencies:
       '@sveltejs/adapter-auto':
         specifier: ^8.0.1
@@ -168,6 +172,11 @@ packages:
 
   '@sveltejs/adapter-auto@8.0.1':
     resolution: {integrity: sha512-JXpRDJy/HxzhZsGS68C/SZ8BlndsfcGf/0X73WB05DAQJMR4Vi6k0hBYT+ZPgPxU4L0+G+irAHPN05YNCCGszA==}
+    peerDependencies:
+      '@sveltejs/kit': ^3.0.0-next.0
+
+  '@sveltejs/adapter-static@4.0.1':
+    resolution: {integrity: sha512-svOU1OcBiJ9Kn1cdxHDmJIsBy1/iQe9STPvUFkO2/iinxPFS7r8fc9TiCaWWUgbrE+7ox6Bt4MURv3RPi7sunQ==}
     peerDependencies:
       '@sveltejs/kit': ^3.0.0-next.0
 
@@ -563,6 +572,10 @@ snapshots:
       acorn: 8.19.1
 
   '@sveltejs/adapter-auto@8.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2))(svelte@5.60.2)(typescript@6.0.3)(vite@8.4.2))':
+    dependencies:
+      '@sveltejs/kit': 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2))(svelte@5.60.2)(typescript@6.0.3)(vite@8.4.2)
+
+  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2))(svelte@5.60.2)(typescript@6.0.3)(vite@8.4.2))':
     dependencies:
       '@sveltejs/kit': 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2))(svelte@5.60.2)(typescript@6.0.3)(vite@8.4.2)
 
